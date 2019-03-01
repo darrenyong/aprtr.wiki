@@ -1,7 +1,7 @@
 # Table of Contents
-1. [Database Schema](https://github.com/darrenyong/fullStack/wiki/Schema,-Joins-&-Associations#database-schema)
-2. [Joins Tables](https://github.com/darrenyong/fullStack/wiki/Schema,-Joins-&-Associations#joins-tables)
-3. [Associations](https://github.com/darrenyong/fullStack/wiki/Schema,-Joins-&-Associations#associations)
+1. [Database Schema](https://github.com/darrenyong/Aprtr/wiki/Schema,-Joins-&-Associations#database-schema)
+2. [Joins Tables](https://github.com/darrenyong/Aprtr/wiki/Schema,-Joins-&-Associations#joins-tables)
+3. [Associations](https://github.com/darrenyong/Aprtr/wiki/Schema,-Joins-&-Associations#associations)
 
 # Database Schema
 ## `Users`
