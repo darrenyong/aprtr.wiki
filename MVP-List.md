@@ -13,7 +13,11 @@ Aprtr, a Flickr clone, is a social media website that allows users to upload and
 
 ***
 
-### 1. User Authentication (02/28/2019, ~2 days)
+### 1. User Authentication
+| Expected Completion    | Actual Completion    |
+|------------------------|----------------------|
+| 02/28/2019 (~2.5 days) | 03/01/2019 (~3 days) |
+
 Users should have the following functionality: 
 * sign up, sign in, and logout
 * use a demo login to try the website
@@ -24,7 +28,10 @@ There should also be the following:
 * smooth, bug-free navigation
 * adequate and appropriate seeds to demonstrate the feature
 
-### 2. Hosting on Heroku (03/01/2019, ~1 day)
+### 2. Hosting on Heroku ()
+| Expected Completion | Actual Completion    |
+|---------------------|----------------------|
+| 03/01/2019 (~1 day) | 02/27/2019 (~0.5 day)|
 
 ### 3. Photos (03/02/2019, ~2 days)
 Logged in users should have the following functionality: 
