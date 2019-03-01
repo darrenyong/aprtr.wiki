@@ -28,7 +28,7 @@ There should also be the following:
 * smooth, bug-free navigation
 * adequate and appropriate seeds to demonstrate the feature
 
-### 2. Hosting on Heroku ()
+### 2. Hosting on Heroku
 | Expected Completion | Actual Completion    |
 |---------------------|----------------------|
 | 03/01/2019 (~1 day) | 02/27/2019 (~0.5 day)|
