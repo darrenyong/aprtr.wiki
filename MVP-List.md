@@ -33,7 +33,11 @@ There should also be the following:
 |---------------------|----------------------|
 | 03/01/2019 (~1 day) | 02/27/2019 (~0.5 day)|
 
-### 3. Photos (03/02/2019, ~2 days)
+### 3. Photos
+| Expected Completion  | Actual Completion    |
+|----------------------|----------------------|
+| 03/02/2019 (~2 days) |         N/A          |
+
 Logged in users should have the following functionality: 
 * upload photos
 * view their uploaded photos
@@ -51,7 +55,11 @@ There should also be the following:
 * smooth, bug-free navigation
 * adequate and appropriate seeds to demonstrate the feature
 
-### 4. Albums (03/04/2019, ~2 days)
+### 4. Albums
+| Expected Completion  | Actual Completion    |
+|----------------------|----------------------|
+| 03/04/2019 (~2 days) |         N/A          |
+
 Logged in users should have the following functionality:
 * create albums
 * add pictures to existing albums
@@ -63,7 +71,11 @@ There should also be the following:
 * smooth, bug-free navigation
 * adequate and appropriate seeds to demonstrate the feature
 
-### 5. Comments (03/06/2019, ~2 days)
+### 5. Comments
+| Expected Completion  | Actual Completion    |
+|----------------------|----------------------|
+| 03/06/2019 (~2 days) |         N/A          |
+
 Logged in users should have the following functionality:
 * create new comment on photos
 * edit their comments
@@ -74,7 +86,11 @@ There should also be the following:
 * smooth, bug-free navigation
 * adequate and appropriate seeds to demonstrate the feature
 
-### 6. Tags (03/08/2019, ~2 days)
+### 6. Tags
+| Expected Completion  | Actual Completion    |
+|----------------------|----------------------|
+| 03/08/2019 (~2 days) |         N/A          |
+
 Logged in users should have the following functionality:
 * create tags
 * view all their tags
@@ -86,3 +102,6 @@ There should also be the following:
 * adequate and appropriate seeds to demonstrate the feature
 
 ### 7. Production README (03/08/2019, ~0.5 day)
+| Expected Completion   | Actual Completion    |
+|-----------------------|----------------------|
+| 03/06/2019 (~0.5 day) |         N/A          |
