@@ -8,5 +8,5 @@ Welcome to the Aprtr Wiki!
 * [Schema, Joins & Associations](https://github.com/darrenyong/fullStack/wiki/Schema,-Joins-&-Associations)
 
 
-You can view the [live site](https://www.flickr.com/)
+You can view the [live site](https://aprtr.herokuapp.com/#/)
 
