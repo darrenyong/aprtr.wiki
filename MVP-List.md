@@ -2,13 +2,13 @@
 Aprtr, a Flickr clone, is a social media website that allows users to upload and share photos that can be viewed by other users. Users will have the ability to create albums, comment on other users' photos and add tags to their uploaded photos.
 
 ## List of Features
-1. [User Authentication](https://github.com/darrenyong/Aprtr/wiki/MVP-List#1-user-authentication-02282019-2-days)
-2. [Hosting on Heroku](https://github.com/darrenyong/Aprtr/wiki/MVP-List#2-hosting-on-heroku-03012019-1-day)
-3. [Photos](https://github.com/darrenyong/Aprtr/wiki/MVP-List#3-photos-03022019-2-days)
-4. [Albums](https://github.com/darrenyong/Aprtr/wiki/MVP-List#4-albums-03042019-2-days)
-5. [Comments](https://github.com/darrenyong/Aprtr/wiki/MVP-List#5-comments-03062019-2-days)
-6. [Tags](https://github.com/darrenyong/Aprtr/wiki/MVP-List#6-tags-03082019-2-days)
-7. [Production README](https://github.com/darrenyong/Aprtr/wiki/MVP-List#7-production-readme-03082019-05-day)
+1. [User Authentication](https://github.com/darrenyong/Aprtr/wiki/MVP-List#1-user-authentication)
+2. [Hosting on Heroku](https://github.com/darrenyong/Aprtr/wiki/MVP-List#2-hosting-on-heroku)
+3. [Photos](https://github.com/darrenyong/Aprtr/wiki/MVP-List#3-photos)
+4. [Albums](https://github.com/darrenyong/Aprtr/wiki/MVP-List#4-albums)
+5. [Comments](https://github.com/darrenyong/Aprtr/wiki/MVP-List#5-comments)
+6. [Tags](https://github.com/darrenyong/Aprtr/wiki/MVP-List#6-tags)
+7. [Production README](https://github.com/darrenyong/Aprtr/wiki/MVP-List#7-production-readme)
 
 
 ***
