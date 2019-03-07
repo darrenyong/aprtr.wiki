@@ -1,1 +1,0 @@
-[Back to top](https://github.com/darrenyong/Aprtr/wiki/Backend-Routes)
