@@ -36,7 +36,7 @@ There should also be the following:
 ### 3. Photos
 | Expected Completion  | Actual Completion    |
 |----------------------|----------------------|
-| 03/02/2019 (~2 days) |         N/A          |
+| 03/02/2019 (~2 days) | 03/07/2019 (~6 days) |
 
 Logged in users should have the following functionality: 
 * upload photos
